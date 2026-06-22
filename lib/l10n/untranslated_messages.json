@@ -1,0 +1,27 @@
+{
+  "ar": [
+    "generateMedicalReport",
+    "selectDateRange",
+    "generatingReport",
+    "downloadingReport",
+    "reportGeneratedSuccessfully",
+    "shareReport",
+    "failedToGenerateReport",
+    "reportPeriod",
+    "includePredictions",
+    "generateReport"
+  ],
+
+  "fr": [
+    "generateMedicalReport",
+    "selectDateRange",
+    "generatingReport",
+    "downloadingReport",
+    "reportGeneratedSuccessfully",
+    "shareReport",
+    "failedToGenerateReport",
+    "reportPeriod",
+    "includePredictions",
+    "generateReport"
+  ]
+}

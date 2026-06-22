@@ -1,0 +1,33 @@
+{
+  "appName": "AsthmaGuard",
+  "settings": "Settings",
+  "theme": "Theme",
+  "language": "Language",
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  "about": "About",
+  "version": "Version",
+
+  "home": "Home",
+  "dashboard": "Dashboard",
+  "profile": "Profile",
+  "airQuality": "Air Quality",
+  "medications": "Medications",
+  "symptoms": "Symptoms",
+  "triggers": "Triggers",
+
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "add": "Add",
+  "search": "Search",
+  "refresh": "Refresh",
+
+  "login": "Login",
+  "register": "Register",
+  "email": "Email",
+  "password": "Password",
+  "forgotPassword": "Forgot Password",
+  "logout": "Logout"
+}

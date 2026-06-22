@@ -1,0 +1,33 @@
+{
+  "appName": "حارس الربو",
+  "settings": "الإعدادات",
+  "theme": "المظهر",
+  "language": "اللغة",
+  "darkMode": "الوضع الداكن",
+  "lightMode": "الوضع الفاتح",
+  "about": "حول",
+  "version": "الإصدار",
+
+  "home": "الرئيسية",
+  "dashboard": "لوحة المعلومات",
+  "profile": "الملف الشخصي",
+  "airQuality": "جودة الهواء",
+  "medications": "الأدوية",
+  "symptoms": "الأعراض",
+  "triggers": "المحفزات",
+
+  "save": "حفظ",
+  "cancel": "إلغاء",
+  "delete": "حذف",
+  "edit": "تعديل",
+  "add": "إضافة",
+  "search": "بحث",
+  "refresh": "تحديث",
+
+  "login": "تسجيل الدخول",
+  "register": "تسجيل",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "forgotPassword": "نسيت كلمة المرور",
+  "logout": "تسجيل الخروج"
+}
